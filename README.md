@@ -1,2 +1,2 @@
 # Business-Analytics
-Business analytics dashboard using HTML, CSS, Javascript.
+A business analytics dashboard built with HTML, CSS and JavaScript — no frameworks needed, just open it in a browser and you're good to go. It's got a dark sidebar with navigation links, KPI cards showing your revenue, users, orders and conversion rate, a line chart and doughnut chart powered by Chart.js, and a transactions table you can filter by status. There's also a dark/light mode toggle and everything's in Rands (ZAR) since we're keeping it local.
